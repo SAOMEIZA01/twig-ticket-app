@@ -1,0 +1,43 @@
+{% extends "layout.twig" %}
+{% block title %}Tickets — TicketApp{% endblock %}
+{% block content %}
+<section>
+  <div class="flex-between">
+    <h2>Tickets</h2>
+    <button id="toggleForm" class="btn btn-outline">Create Ticket</button>
+  </div>
+
+  <div id="ticketFormWrap" hidden>
+    <form id="ticketForm" class="card">
+      <div class="form-group">
+        <label for="title">Title</label>
+        <input id="title" name="title" required>
+        <small id="error-title" class="form-error" hidden></small>
+      </div>
+
+      <div class="form-group">
+        <label for="status">Status</label>
+        <select id="status" name="status" required>
+          <option value="open">open</option>
+          <option value="in_progress">in_progress</option>
+          <option value="closed">closed</option>
+        </select>
+        <small id="error-status" class="form-error" hidden></small>
+      </div>
+
+      <div class="form-group">
+        <label for="description">Description</label>
+        <textarea id="description" name="description" rows="4"></textarea>
+        <small id="error-description" class="form-error" hidden></small>
+      </div>
+
+      <div>
+        <button type="submit" class="btn btn-primary">Save</button>
+        <button id="cancelForm" type="button" class="btn btn-outline">Cancel</button>
+      </div>
+    </form>
+  </div>
+
+  <div id="ticketsList" class="grid"></div>
+</section>
+{% endblock %}

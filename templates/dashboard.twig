@@ -1,0 +1,30 @@
+{% extends "layout.twig" %}
+{% block title %}Dashboard — TicketApp{% endblock %}
+{% block content %}
+<section aria-labelledby="dash-title">
+  <h2 id="dash-title">Dashboard</h2>
+
+  <div id="stats" class="stats-grid">
+    <div class="card">
+      <div class="label">Total tickets</div>
+      <div id="stat-total" class="stat-value">0</div>
+    </div>
+    <div class="card">
+      <div class="label">Open</div>
+      <div id="stat-open" class="stat-value">0</div>
+    </div>
+    <div class="card">
+      <div class="label">In progress</div>
+      <div id="stat-inprogress" class="stat-value">0</div>
+    </div>
+    <div class="card">
+      <div class="label">Closed</div>
+      <div id="stat-closed" class="stat-value">0</div>
+    </div>
+  </div>
+
+  <div class="mt-4">
+    <a href="/tickets" class="btn btn-primary">Manage Tickets</a>
+  </div>
+</section>
+{% endblock %}

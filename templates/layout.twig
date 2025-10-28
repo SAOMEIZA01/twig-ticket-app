@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>{% block title %}TicketApp{% endblock %}</title>
+  <link rel="stylesheet" href="/assets/css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="/" class="brand">TicketApp</a>
+      <nav>
+        <a href="/">Home</a>
+        <a href="/tickets">Tickets</a>
+        <a href="/dashboard">Dashboard</a>
+        {% if session %}
+          <button id="logoutBtn" class="link-button">Logout</button>
+        {% else %}
+          <a href="/auth/login">Login</a>
+        {% endif %}
+      </nav>
+    </div>
+  </header>
+
+  <main class="container main-content">
+    {% block content %}{% endblock %}
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">© {{ "now"|date("Y") }} TicketApp — Built for HNG Stage 2</div>
+  </footer>
+
+  <div id="toast" aria-live="polite" class="toast-container" hidden></div>
+
+  <script src="/assets/js/app.js" defer></script>
+  {% block scripts %}{% endblock %}
+</body>
+</html>

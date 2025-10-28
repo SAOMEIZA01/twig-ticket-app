@@ -1,0 +1,28 @@
+{% extends "layout.twig" %}
+{% block title %}Sign up — TicketApp{% endblock %}
+{% block content %}
+<section class="auth-card" aria-labelledby="signup-title">
+  <h2 id="signup-title">Create account</h2>
+  <form id="signupForm" class="card">
+    <div class="form-group">
+      <label for="name">Full name</label>
+      <input id="name" name="name" required>
+      <small class="form-error" hidden></small>
+    </div>
+    <div class="form-group">
+      <label for="email">Email</label>
+      <input id="email" type="email" name="email" required>
+      <small class="form-error" hidden></small>
+    </div>
+    <div class="form-group">
+      <label for="password">Password</label>
+      <input id="password" name="password" type="password" required>
+      <small class="form-error" hidden></small>
+    </div>
+
+    <div>
+      <button type="submit" class="btn btn-primary">Create account</button>
+    </div>
+  </form>
+</section>
+{% endblock %}

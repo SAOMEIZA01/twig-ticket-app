@@ -1,0 +1,23 @@
+{% extends "layout.twig" %}
+{% block title %}TicketApp — Home{% endblock %}
+{% block content %}
+<section class="hero" aria-labelledby="hero-heading">
+  <div class="hero-inner">
+    <div class="hero-content">
+      <h1 id="hero-heading">TicketApp — Manage support tickets simply</h1>
+      <p class="lead">Create, track, and resolve tickets — consistent UI across platforms.</p>
+      <div class="hero-ctas">
+        <a href="/auth/login" class="btn btn-primary">Login</a>
+        <a href="/auth/signup" class="btn btn-outline">Get Started</a>
+      </div>
+    </div>
+    <div class="hero-visual" aria-hidden>
+      <div class="decor-circle circle-1"></div>
+      <div class="decor-circle circle-2"></div>
+      <svg class="hero-wave" viewBox="0 0 1440 100" preserveAspectRatio="none" aria-hidden>
+        <path d="M0,30 C360,80 1080,0 1440,30 L1440 100 L0 100 Z" fill="#2563eb" opacity="0.06" />
+      </svg>
+    </div>
+  </div>
+</section>
+{% endblock %}
